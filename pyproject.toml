@@ -1,0 +1,22 @@
+[project]
+name = "fastapituts"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiosqlite>=0.21.0",
+    "fastapi>=0.118.0",
+    "fastapi-users[sqlalchemy]>=14.0.1",
+    "imagekitio>=5.8.0",
+    "python-dotenv>=1.1.1",
+    "streamlit>=1.50.0",
+    "uvicorn[standard]>=0.37.0",
+]
+
+[project.scripts]
+fastapituts = "fastapituts:main"
+
+[build-system]
+requires = ["uv_build>=0.12.4,<0.13.0"]
+build-backend = "uv_build"
